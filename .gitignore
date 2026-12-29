@@ -1,0 +1,10 @@
+/test_pool
+/demo_pool
+/checked_pool
+.DS_Store
+.env
+.env.*
+*.pem
+*.key
+*.log
+.venv/
